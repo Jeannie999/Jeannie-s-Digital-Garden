@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/foods/recipes/beef/steak-don/","tags":["food/recipe","gardenEntry"],"created":"2026-12-29T15:22:38.852+08:00","updated":"2026-12-29T15:31:57.412+08:00","dg-note-properties":{"updated":"2026-12-29T15:25:00","aliases":null,"tags":["food/recipe","gardenEntry"]}}
+{"dg-publish":true,"permalink":"/foods/recipes/beef/steak-don/","tags":["food/recipe"],"created":"2026-12-29T15:22:38.852+08:00","updated":"2026-12-29T15:33:36.795+08:00","dg-note-properties":{"updated":"2026-12-29T15:25:00","aliases":null,"tags":["food/recipe"]}}
 ---
 
 
