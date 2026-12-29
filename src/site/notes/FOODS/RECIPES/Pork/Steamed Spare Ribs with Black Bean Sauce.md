@@ -1,12 +1,18 @@
 ---
-{"dg-publish":true,"permalink":"/foods/recipes/pork/steamed-spare-ribs-with-black-bean-sauce/","tags":["Pork","ChineseFood","recipe"],"created":"2026-11-01T20:58:49.972+07:00","updated":"2026-11-01T21:03:59.242+07:00","dg-note-properties":{"updated":"2026-11-01T20:59:00","aliases":null,"tags":["Pork","ChineseFood","recipe"]}}
+{"dg-publish":true,"permalink":"/foods/recipes/pork/steamed-spare-ribs-with-black-bean-sauce/","tags":["food/recipe"],"created":"2026-11-01T21:58:49.972+08:00","updated":"2026-12-29T20:41:09.118+08:00","dg-note-properties":{"updated":"2026-11-01T20:59:00","aliases":null,"tags":["food/recipe"]}}
 ---
+
+
+## 🧭 Connections
+**Section:** [[HUBS/Food sections/Recipes\|Recipes]]
+**About:** [[HUBS/Ingredients & dishes/Pork\|Pork]] · [[HUBS/Cuisines/Chinese Food\|Chinese Food]] · [[Dim Sum\|Dim Sum]]
+**Related:** [[FOODS/SUPPLIER/Bali/Bali Happy Organic Kedonganan (Babi)\|Bali Happy Organic Kedonganan (Babi)]] · [[FOODS/SUPPLIER/Jakarta/CLK supplier meat & frozen\|CLK supplier meat & frozen]]
 
 ## 🔗Source
 https://pattyplates.com/moms-steamed-spare-ribs-with-black-bean-sauce/
 
 ## 🍽️ Photo
-![Pasted image 20261101205943.png](/img/user/Pasted%20image%2020261101205943.png)
+![Pasted image 20261101205943.png](/img/user/Vault/IMAGES/Pasted%20image%2020261101205943.png)
 
 
 ## 🛒 Ingredients
